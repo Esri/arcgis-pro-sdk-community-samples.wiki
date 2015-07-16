@@ -22,9 +22,9 @@ Visual Studio: 2013
 
 An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demonstrates a specific functionality of ArcGIS Pro using its .NET API. ArcGIS Pro Add-In Samples are available in this repository [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples).
 
-[arcgis-pro-sdk](): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
+[ArcGIS Pro 1.1 SDK for .Net community samples](../../arcgis-pro-sdk-community-samples): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
 
-[arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/How-to-contribute-samples) to learn how to contribute code samples.
+[arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/proguide-contribute-samples) to learn how to contribute code samples.
 
 ##Purpose of the ArcGIS Pro Samples
 
