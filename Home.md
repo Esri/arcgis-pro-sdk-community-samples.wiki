@@ -1,47 +1,59 @@
-#arcgis-pro-sdk-community-samples - ArcGIS Pro 1.1 (Beta) Wiki
+#arcgis-pro-sdk-community-samples - ArcGIS Pro 1.1 SDK for .NET Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.1 SDK for .NET (Beta).  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, Sharing, TaskAssistant, and Workflow.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.1 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
 
-* [Requirements](#requirements)  
-* [Download](#download)  
+* [Resources](#resources)  
+* [Requirements](#requirements)
+* [Download](#download)
+* [Issues](#issues)
 * [ProConcepts: ArcGIS Pro Add-in Samples](ProConcepts-ArcGIS-Pro-Add-in-Samples)  
 * [ProGuide: Contribute Samples](ProGuide-Contribute-Samples)  
-* [Resources](#resources)  
 
 ##Resources
 
-ArcGIS Pro SDK resources, including concepts, guides, tutorials, and snippets, will be available at ArcGIS Pro 1.1 Beta in the [arcgis-pro-sdk repository](https://github.com/esri/arcgis-pro-sdk). The [arcgis-pro-sdk-community-samples repo](https://github.com/esri/arcgis-pro-sdk-community-samples) hosts ArcGIS Pro samples that provide some guidance on how to use the new .NET API to extend ArcGIS Pro. A complete [API Reference](http://pro.arcgis.com/en/pro-app/beta/sdk/api-reference/) is also available online.
-
-* [ArcGIS Pro API Reference Guide](http://pro.arcgis.com/en/pro-app/beta/sdk/api-reference/)
-* [arcgis-pro-sdk-community-samples](../../../arcgis-pro-sdk-community-samples)
-* <a href="http://pro.arcgis.com/en/pro-app/beta/sdk/" target="_blank">ArcGIS Pro SDK (prodev.arcgis.com)</a>
-* [FAQ](../../wiki/FAQ)
+* [API Reference online](http://pro.arcgis.com/en/pro-app/sdk/api-reference)
+* <a href="http://pro.arcgis.com/en/pro-app/sdk/" target="_blank">ArcGIS Pro SDK for .NET (pro.arcgis.com)</a>
+* [arcgis-pro-sdk-community-samples](http://github.com/Esri/arcgis-pro-sdk-community-samples)
+* [FAQ](http://github.com/Esri/arcgis-pro-sdk/wiki/FAQ)
+* [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/1.1.0.3308)
 * [ProConcepts: ArcGIS Pro Add in Samples](https://github.com/Esri/arcgis-pro-sdk-community-samples/wiki/ProConcepts-ArcGIS-Pro-Add-in-Samples)
 
-###Download
-
-Download the ArcGIS Pro SDK from the [ArcGIS Pro Beta Community](http://pro.arcgis.com/en/pro-app/).
-
-##Requirements 
+##Requirements
 The requirements for the machine on which you develop your ArcGIS Pro add-ins are listed here.
 
+####ArcGIS Pro
+
+* ArcGIS Pro 1.1
+
 ####Supported platforms
+
 * Windows 8.1 Basic, Professional, and Enterprise (64 bit [EM64T]) 
 * Windows 8 Basic, Professional, and Enterprise (64 bit [EM64T]) 
 * Windows 7 SP1 Ultimate, Enterprise, Professional, and Home Premium (64 bit [EM64T]) 
 
 ####Supported .NET framework
+
 * 4.5.2 
 * 4.5.1 
 * 4.5 
-  
+
 ####Supported IDEs
+
 * Visual Studio 2013 (Professional, Premium, Ultimate, and Community Editions) 
+
+##Download
+
+ArcGIS Pro SDK for .NET can be downloaded and installed using either one of the following options:
+
+* Download and install from within Visual Studio
+* Download from MyEsri.com
+
+Read the [Installing ArcGIS Pro SDK for .NET](https://github.com/Esri/arcgis-pro-sdk/wiki#installing-arcgis-pro-sdk-for-net) section below for more information.
 
 ## Issues
 
@@ -70,10 +82,4 @@ limitations under the License.
 
 A copy of the license is available in the repository's [license.txt](./License.txt) file.
 
-[](Esri Tags: ArcGIS-Pro-SDK)
-[](Esri Language: C-Sharp)​
 
-<p align = center><img src="https://github.com/Esri/arcgis-pro-sdk/wiki/images/ArcGISPro.png"  alt="pre-req" align = "top" height = "20" width = "20" >
-<b> ArcGIS Pro 1.1 SDK for Microsoft .NET Framework (Beta)</b>
-</p>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Home](https://github.com/Esri/arcgis-pro-sdk/wiki) | <a href="http://pro.arcgis.com/en/pro-app/beta/sdk" target="_blank">ArcGIS Pro SDK</a> | <a href="http://pro.arcgis.com/en/pro-app/beta/sdk/api-reference/" target="_blank">API Reference</a> | [Requirements](https://github.com/Esri/arcgis-pro-sdk/wiki#system-requirements) | [Download](https://github.com/Esri/arcgis-pro-sdk/wiki#download) |  <a href="http://github.com/esri/arcgis-pro-sdk-community-samples" target="_blank">Samples</a>

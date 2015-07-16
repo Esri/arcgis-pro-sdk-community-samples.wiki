@@ -3,8 +3,8 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          10\29\2014
-ArcGIS Pro:    1.0
+Date:          07/15/2015
+ArcGIS Pro:    1.1
 Visual Studio: 2013
 ```
 ###In this topic
@@ -15,15 +15,14 @@ Visual Studio: 2013
 [Contribute Samples](#contribute-samples)<br>
 [Elements of an ArcGIS Pro Sample](#elements-of-an-arcgis-pro-sample)<br>
 [Sample Face Page](#samples-face-page)<br>
-[ArcGIS Pro SDK common code assembly](#arcgis-pro-sdk-common-code-assembly)<br>
 
 ***
 
 ##What is an ArcGIS Pro Sample?
 
-An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demonstrates a specific functionality of ArcGIS Pro using its .NET API. ArcGIS Pro Add-In Samples are available in the following two repositories on GitHub.com: [arcgis-pro-sdk](), [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples).
+An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demonstrates a specific functionality of ArcGIS Pro using its .NET API. ArcGIS Pro Add-In Samples are available in this repository [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples).
 
-[arcgis-pro-sdk](): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring and Map Exploration_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
+[arcgis-pro-sdk](): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
 
 [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/How-to-contribute-samples) to learn how to contribute code samples.
 
@@ -33,7 +32,7 @@ The goal of ArcGIS Pro Samples is to provide developers some guidance on how to 
 
 ##ArcGIS Pro Samples Topics
 
-ArcGIS Pro Samples in the [arcgis-pro-sdk](../../arcgis-pro-sdk) and [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repositories are categorized into a set of pre-defined topics.  The sample will be placed in a physical folder that corresponds to the topic name. The add-in's config.daml file will also contain metadata that lists the topic. For example, if the Add-in illustrates Map Authoring and Geoprocessing then the &lt;Subject&gt;&lt;/Subject&gt; tag in the Config.daml would look like this:
+ArcGIS Pro Samples in the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repository are categorized into a set of pre-defined topics.  The sample will be placed in a physical folder that corresponds to the topic name. The add-in's config.daml file will also contain metadata that lists the topic. For example, if the Add-in illustrates Map Authoring and Geoprocessing then the &lt;Subject&gt;&lt;/Subject&gt; tag in the Config.daml would look like this:
 
 ```
 <ArcGIS defaultAssembly="MySample.dll" ...>
@@ -73,13 +72,28 @@ Functionality that creates, manipulates, edits, or uses Maps and Layers. This in
 #####Map Exploration
 Functionality that manipulates and interacts with the mapview. This includes bookmarks, camera, time, feature selection tools, identify, SLAP, and measure. Map Exploration API functionality is primarily found in ArcGIS.Desktop.Mapping.dll.
 
+#####CoreHost 
+This topic provides a brief introduction to building stand-alone apps with the ArcGIS Pro ArcGIS.CoreHost and ArcGIS.Core assemblies.  CoreHost API functionality is primarily found in ArcGIS.CoreHost.dll and ArcGIS.Core.dll.
+
+#####DataReviewer  
+The ArcGIS.Desktop.DataReviewer namespace provides access to the classes and members that offer the ability to manage Reviewer results, sessions, and batch job items. DataReviewer API functionality is primarily found in ArcGIS.Desktop.DataReviewer.dll.
+
+#####Tasks  
+The ArcGIS.Desktop.TaskAssistant namespace provides access to the classes and members that offer the ability to access, open, close or export task items.  Tasks API functionality is primarily found in ArcGIS.Desktop.TaskAssistant.dll. 
+
+#####Sharing  
+The ArcGIS.Desktop.Core namespace provides access to the classes and member that offer access to Portal and ArcGIS Online resources.  Sharing API functionality is primarily found in ArcGIS.Desktop.Sharing.dll.
+
+#####Workflow Manager  
+The ArcGIS.Desktop.Workflow namespace provides access to classes and members that allow you to, establish and manage a Workflow Manager database connection, create jobs and configure their properties, execute job workflows and queries, and retrieve configuration information from the Workflow Manager database.  Workflow Manager API functionality is primarily found in ArcGIS.Desktop.Workflow.dll.  
+
 ##Contribute Samples
 
 We welcome sample contributions from everyone to the [arcgis-pro-sdk-community-samples repo](../../arcgis-pro-sdk-community-samples).  Samples have to follow certain guidelines in order to be accepted into this repo. This [wiki](../../arcgis-pro-sdk-community-samples/wiki/ProGuide-Contribute-Samples) provides step by step instructions on how to create an ArcGIS Pro Sample that is ready for the  [arcgis-pro-sdk-community-samples repo](../../arcgis-pro-sdk-community-samples).
 
 ##Elements of an ArcGIS Pro Sample
 
-When you have an ArcGIS Sample ready for contribution, use the checklist below to confirm that you have met all the requirements for it to be accepted into the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repository. It is important to understand what a [Sample Face Page](#Sample-Face-Page) is in order to complete these requirements.
+When you have an ArcGIS Sample ready for contribution, use the checklist below to confirm that you have met all the requirements for it to be accepted into the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repository. Once the sample has been accepted a [Sample Face Page](#samples-face-page) is automatically generated and added to your solution.
 
 **1.** Turn on the XML Documentation for your sample. **(Required)**<br>
 
@@ -89,7 +103,7 @@ Right click the project node and select ```Properties``` from the context menu c
 
 **2.** Provide triple slash comment for the Module class. **(Required)**<br>
 
-At a minimum, the Summary tag should explain the purpose of the sample. The information provided in the Summary tag will be the _Abstract_ for the sample face page. Additionally, the Remarks tag can be filled with some extra information that you want to share about the sample. This is where you can provide screenshots of your sample. Screenshots should be included in your project in a ```screenshots``` folder.This information will be used in the _How to use the sample_ section of the sample face page. This triple slash comment you provide will enhance the search engine hits for your sample.  A good example of a triple slash comments for a Module class is illustrated below. <br>
+At a minimum, the Summary tag should explain the purpose of the sample. The information provided in the Summary tag will be the _Abstract_ for the sample face page. Additionally, the Remarks tag can be filled with some extra information that you want to share about the sample. This is where you can provide screenshots of your sample. Screenshots should be included in your project in a ```screenshots``` folder. This information will be used in the _How to use the sample_ section of the sample face page. This triple slash comment you provide will enhance the search engine hits for your sample.  A good example of a triple slash comments for a Module class is illustrated below. <br>
 
 ```csharp
 /// <summary>
@@ -152,7 +166,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### C&#35;
 ```csharp
-//   Copyright 2014 Esri
+//   Copyright 2015 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -168,7 +182,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### Visual Basic
 ```vb
-'   Copyright 2014 Esri
+'   Copyright 2015 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
@@ -182,10 +196,6 @@ The information you provide here will be used in the sample face page to create 
 '   limitations under the License. 
 ```
 
-**6.** Create a sample face page **(Optional)**<br>
-
-At the root of every sample project, a _Markdown_ (.md) file is required. This file is the sample face page and it will contain all the metadata that describes your sample. ArcGIS Pro SDK provides a [Pro Generate Facepage tool]() to create this face page.
-
 ##Samples face page
 
 Each sample has a face page in markdown format (.md) which contains metadata and description information for the sample. Key elements of a face page are:
@@ -197,5 +207,3 @@ Each sample has a face page in markdown format (.md) which contains metadata and
 5. How to use the Sample section
 
 ![Anatomy of a Sample Face Page](images/ProConcepts ArcGIS Pro Add in Samples/anatomy-face-page.png "Anatomy of a Sample Face Page")
-
-##ArcGIS Pro SDK common code assembly

@@ -7,8 +7,8 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          11/4/2014
-ArcGIS Pro:    1.0
+Date:          07/15/2015
+ArcGIS Pro:    1.1
 Visual Studio: 2013
 ```
 ### Submission Process
@@ -16,7 +16,7 @@ Visual Studio: 2013
 If you wish to contribute to this website, please fork it on GitHub, push your sample to a named branch, then send a pull request. Please ensure all class files have triple slash comments and you have added the copyright header. Step by step instructions can be found below.
 
 ##### Resources
-* Download the ArcGIS Pro SDK from [here](../../arcgis-pro-sdk/wiki/Download-ArcGIS-Pro-SDK)
+* Download the ArcGIS Pro SDK from [here](http://github.com/esri/arcgis-pro-sdk/wiki#download)
 * If you do not have one already, create an account on https://github.com/
 * Download and install Git SCM from http://git-scm.com/. (Note: Command line examples explained below use the Git Bash shell included with Git SCM.)
 
@@ -66,7 +66,7 @@ $git checkout -b <username>/<add-in-name>
 ```
 
 ####Step 5 <br>
-**a.** Open Visual Studio. Create a new ArcGIS Pro Module Add-in Project using the [ArcGIS Pro SDK for .NET Project Template](ArcGIS-Pro-SDK-Sample-Helper#create-a-sample). The project should reside in the appropriate  [ArcGIS Pro Topic folder](ProConcepts-ArcGIS-Pro-Add-in-Samples#arcgis-pro-samples-topics) in the  cloned folder created in step 2.
+**a.** Open Visual Studio. Create a new ArcGIS Pro Module Add-in Project using the ArcGIS Pro SDK for .NET Project Templates.  See [Developing with ArcGIS Pro: Getting Started](https://github.com/esri/arcgis-pro-sdk/wiki#getting-started) for help.  The project should reside in the appropriate  [ArcGIS Pro Topic folder](ProConcepts-ArcGIS-Pro-Add-in-Samples#arcgis-pro-samples-topics) in the  cloned folder created in step 2.
 
 If you already have an ArcGIS Pro Add-In, then open this project in Visual Studio.
 
@@ -76,14 +76,8 @@ If you already have an ArcGIS Pro Add-In, then open this project in Visual Studi
 
 ![GenericInformation32.png](images/ProGuideContributeSamples/GenericInformation32.png)Right click the project node and select ```Properties``` from the context menu choices. In the project Properties dialog, select the ```Build``` tab and turn on ```XML Documentation File``` checkbox. <br>
 
-
-####Step 6 **(Optional)**<br>
-Code your Sample. An [ArcGIS Pro SDK common code assembly](ProConcepts-ArcGIS-Pro-Add-in-Samples#arcgis-pro-sdk-common-code-assembly) is available to use.
-
-If you are using an existing sample, confirm that it is compiles and runs.
-
-####Step 7<br>
-Add triple slash comments for the Module class in your sample. At a minimum, the ```Summary``` tag should explain the purpose of the sample. Additionally, the ```Remarks``` tag can be filled with some extra information that you want to share about the sample. To learn more about why this information is needed, refer to the [Elements of an ArcGIS Pro Sample](#elements-of-an-arcgis-pro-sample) wiki.
+####Step 6<br>
+Add triple slash comments for the Module class in your sample. At a minimum, the ```Summary``` tag should explain the purpose of the sample. Additionally, the ```Remarks``` tag can be filled with some extra information that you want to share about the sample. The triple slash comments for the Module class is used by an automated tool to create a markdown face page after your sample submission has been accepted.
 
 ```csharp
 /// <summary>
@@ -121,12 +115,12 @@ internal class TimeModule : Module
 {..
 ```
 
-####Step 8<br>
+####Step 7<br>
 Provide a triple slash header for all the classes in your sample. This will help others understand your sample better.
 
 Ideally, you should triple slash comment everything. Remember, others will be reading your comments to understand the purpose of your code.
 
-####Step 9<br>
+####Step 8<br>
 Open the Config.daml file. Complete the metadata section at the top of this file.  
 
 ```xml
@@ -142,9 +136,7 @@ Open the Config.daml file. Complete the metadata section at the top of this file
 </AddInInfo>
 ```
 
-To learn more about why this information is needed, refer to the [Elements of an ArcGIS Pro Sample](#elements-of-an-arcgis-pro-sample) wiki.
-
-####Step 10<br>
+####Step 9<br>
 Add this exact Copyright header to the top of every source file:
 
 ###### C&#35;
@@ -179,10 +171,10 @@ Add this exact Copyright header to the top of every source file:
 '   limitations under the License. 
 ```
 
-####Step 11 <br>
+####Step 10 <br>
 Compile and run your sample to test it with ArcGIS Pro.
 
-####Step 12 <br>
+####Step 11 <br>
 ``Stage`` and ``Commit`` your changes to your local branch.
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -192,7 +184,7 @@ $git add --all
 $git commit -m "Comment describing change"
 ```
 
-####Step 13 <br>
+####Step 12 <br>
 ``Push`` your branch to your remote repository on GitHub.
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -201,7 +193,7 @@ $git commit -m "Comment describing change"
 git push origin <username>/<add-in-name>
 ```
 
-####Step 14 <br>
+####Step 13 <br>
 
 Submit a pull request. The ArcGIS Pro SDK team will process the pull request.
 
