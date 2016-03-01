@@ -8,7 +8,7 @@ Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
 Date:          07/15/2015
-ArcGIS Pro:    1.1
+ArcGIS Pro:    1.2
 Visual Studio: 2013, 2015
 ```
 ### Submission Process
@@ -16,7 +16,7 @@ Visual Studio: 2013, 2015
 If you wish to contribute to this website, please fork it on GitHub, push your sample to a named branch, then send a pull request. Please ensure all class files have triple slash comments and you have added the copyright header. Step by step instructions can be found below.
 
 ##### Resources
-* Download the ArcGIS Pro SDK from [here](http://github.com/esri/arcgis-pro-sdk/wiki#download)
+* Download the ArcGIS Pro SDK from [here](https://github.com/esri/arcgis-pro-sdk/wiki#installing-arcgis-pro-sdk-for-net)
 * If you do not have one already, create an account on https://github.com/
 * Download and install Git SCM from http://git-scm.com/. (Note: Command line examples explained below use the Git Bash shell included with Git SCM.)
 
@@ -141,7 +141,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### C&#35;
 ```csharp
-//   Copyright 2015 Esri
+//   Copyright 2016 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -157,7 +157,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### Visual Basic
 ```vb
-'   Copyright 2015 Esri
+'   Copyright 2016 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at

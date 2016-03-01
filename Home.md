@@ -1,44 +1,50 @@
-#arcgis-pro-sdk-community-samples - ArcGIS Pro 1.1 SDK for .NET Wiki
+#arcgis-pro-sdk-community-samples - ArcGIS Pro 1.2 SDK for .NET Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.1 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.2 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
 
 * [Resources](#resources)  
 * [Requirements](#requirements)
-* [Download](#download)
+* [Installing ArcGIS Pro SDK for .NET](#installing-arcgis-pro-sdk-for-net)
 * [Issues](#issues)
 * [ProConcepts: ArcGIS Pro Add-in Samples](ProConcepts-ArcGIS-Pro-Add-in-Samples)  
 * [ProGuide: Contribute Samples](ProGuide-Contribute-Samples)  
+
 
 ##Resources
 
 * [API Reference online](http://pro.arcgis.com/en/pro-app/sdk/api-reference)
 * <a href="http://pro.arcgis.com/en/pro-app/sdk/" target="_blank">ArcGIS Pro SDK for .NET (pro.arcgis.com)</a>
 * [arcgis-pro-sdk-community-samples](http://github.com/Esri/arcgis-pro-sdk-community-samples)
+* [ArcGIS Pro DAML ID Reference](http://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS Pro DAML ID Reference)
 * [FAQ](http://github.com/Esri/arcgis-pro-sdk/wiki/FAQ)
 * [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/1.1.0.3308)
 * [ProConcepts: ArcGIS Pro Add in Samples](https://github.com/Esri/arcgis-pro-sdk-community-samples/wiki/ProConcepts-ArcGIS-Pro-Add-in-Samples)
 * [Sample data for ArcGIS Pro SDK Community Samples](https://github.com/Esri/arcgis-pro-sdk-community-samples/releases)
+
+![ArcGIS Pro SDK for .NET Icons](https://esri.github.io/arcgis-pro-sdk/images/Home/Image-of-icons.png "ArcGIS Pro SDK Icons")
 
 ##Requirements
 The requirements for the machine on which you develop your ArcGIS Pro add-ins are listed here.
 
 ####ArcGIS Pro
 
-* ArcGIS Pro 1.1
+* ArcGIS Pro $version$
 
 ####Supported platforms
 
+* Windows 10 (Home, Pro, Enterprise, Education) (64 bit [EM64T])  
 * Windows 8.1 Basic, Professional, and Enterprise (64 bit [EM64T]) 
 * Windows 8 Basic, Professional, and Enterprise (64 bit [EM64T]) 
 * Windows 7 SP1 Ultimate, Enterprise, Professional, and Home Premium (64 bit [EM64T]) 
 
 ####Supported .NET framework
 
+* 4.5.6  
 * 4.5.2 
 * 4.5.1 
 * 4.5 
@@ -48,14 +54,14 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 * Visual Studio 2015 (Professional, Enterprise, and Community Editions)
 * Visual Studio 2013 (Professional, Premium, Ultimate, and Community Editions) 
 
-##Download
+##Installing ArcGIS Pro SDK for .NET
 
 ArcGIS Pro SDK for .NET can be downloaded and installed using either one of the following options:
 
-* Download and install from within Visual Studio
-* Download from MyEsri.com (Visual Studio 2013 only)
+* Download and install from within Visual Studio (recommended option)
+* Download from MyEsri.com
 
-Read [Installing ArcGIS Pro SDK for .NET](https://github.com/Esri/arcgis-pro-sdk/wiki#installing-arcgis-pro-sdk-for-net) for more information.
+Read the [ProGuide: Installation and Upgrade](http://github.com/ArcGIS/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) for detailed installation instructions.
 
 ## Issues
 
@@ -68,7 +74,7 @@ Esri welcomes contributions from anyone and everyone. Please see our [guidelines
 Refer to this [wiki](https://github.com/Esri/arcgis-pro-sdk-community-samples/wiki/ProGuide-Contribute-Samples) for detailed instructions on the ArcGIS Pro SDK Samples submission process.
 
 ## Licensing
-Copyright 2015 Esri
+Copyright 2016 Esri
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

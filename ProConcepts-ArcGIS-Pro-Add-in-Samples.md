@@ -4,7 +4,7 @@ Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
 Date:          07/15/2015
-ArcGIS Pro:    1.1
+ArcGIS Pro:    1.2
 Visual Studio: 2013, 2015
 ```
 ###In this topic
@@ -22,9 +22,9 @@ Visual Studio: 2013, 2015
 
 An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demonstrates a specific functionality of ArcGIS Pro using its .NET API. ArcGIS Pro Add-In Samples are available in this repository [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples).
 
-[ArcGIS Pro 1.1 SDK for .Net community samples](../../arcgis-pro-sdk-community-samples): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
+[arcgis-pro-sdk](): Samples in this repository are _the_ cannonical ArcGIS Pro Add-In Samples. The samples in this repository are written and maintained by the ArcGIS Pro teams. The purpose of these are samples are for demonstrating the key functionalities in the following areas of ArcGIS Pro: _Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager_. If you encounter any issues with these samples, please [submit a GitHub issue in this repo](../issues). Browse the table of contents to your right to see the available samples in this repository.<br>
 
-[arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/proguide-contribute-samples) to learn how to contribute code samples.
+[arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/How-to-contribute-samples) to learn how to contribute code samples.
 
 ##Purpose of the ArcGIS Pro Samples
 
@@ -166,7 +166,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### C&#35;
 ```csharp
-//   Copyright 2015 Esri
+//   Copyright 2016 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -182,7 +182,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### Visual Basic
 ```vb
-'   Copyright 2015 Esri
+'   Copyright 2016 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
