@@ -9,9 +9,9 @@ Visual Studio: 2013, 2015
 ```
 ###In this topic
 
-* [Working with the latest version of ArcGIS Pro and ArcGIS Pro SDK](#working-with-the-latest-version-of-arcgis-pro-and-pro-sdk)  
-* [Using GitHub branches to get samples for an earlier version of ArcGIS Pro](#using-github-branches-to-get-samples-for-an-older-arcgis-pro-version)  
-* [Back porting a new sample for an earlier version of ArcGIS Pro](#back-porting-a-new-sample-for-an-older-arcgis-pro-version)
+* [Working with the latest version of ArcGIS Pro and ArcGIS Pro SDK](#working-with-the-latest-version-of-arcgis-pro-and-arcgis-pro-sdk)  
+* [Using GitHub branches to get samples for an earlier version of ArcGIS Pro](#using-github-branches-to-get-samples-for-an-earlier-version-of-arcgis-pro)  
+* [Back porting a new sample for an earlier version of ArcGIS Pro](#back-porting-a-new-sample-for-an-earlier-version-of-arcgis-pro)
 
 ***
 
