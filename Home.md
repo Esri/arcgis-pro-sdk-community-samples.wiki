@@ -1,8 +1,8 @@
-##arcgis-pro-sdk-community-samples - ArcGIS Pro 1.3 SDK for .NET Wiki
+##arcgis-pro-sdk-community-samples - ArcGIS Pro 1.4 SDK for .NET Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.3 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.4 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
@@ -33,7 +33,7 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 
 ####ArcGIS Pro
 
-* ArcGIS Pro 1.3  
+* ArcGIS Pro 1.4  
 
 ####Supported platforms
 

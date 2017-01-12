@@ -4,7 +4,7 @@ Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
 Date:          06/15/2016
-ArcGIS Pro:    1.3
+ArcGIS Pro:    1.4
 Visual Studio: 2013, 2015
 ```
 ###In this topic
