@@ -7,7 +7,7 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          06/15/2016
+Date:          01/12/2017
 ArcGIS Pro:    1.4
 Visual Studio: 2013, 2015
 ```
@@ -141,7 +141,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### C&#35;
 ```csharp
-//   Copyright 2016 Esri
+//   Copyright 2017 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -157,7 +157,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### Visual Basic
 ```vb
-'   Copyright 2016 Esri
+'   Copyright 2017 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at

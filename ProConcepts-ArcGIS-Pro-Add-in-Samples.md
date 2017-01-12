@@ -3,7 +3,7 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          06/15/2016
+Date:          01/12/2017
 ArcGIS Pro:    1.4
 Visual Studio: 2013, 2015
 ```
@@ -166,7 +166,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### C&#35;
 ```csharp
-//   Copyright 2016 Esri
+//   Copyright 2017 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -182,7 +182,7 @@ The information you provide here will be used in the sample face page to create 
 
 ###### Visual Basic
 ```vb
-'   Copyright 2016 Esri
+'   Copyright 2017 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
