@@ -20,12 +20,12 @@ If you wish to contribute to this website, please fork it on GitHub, push your s
 * If you do not have one already, create an account on https://github.com/
 * Download and install Git SCM from http://git-scm.com/. (Note: Command line examples explained below use the Git Bash shell included with Git SCM.)
 
-####Step 1 <br>
+#### Step 1 <br>
 ```Fork``` [this repository](../) to make a copy of it in your account on GitHub. <br>
 
 From [this repo](../), click the ![Fork.PNG](images/ProGuideContributeSamples/Fork.PNG) button at the top right corner. If prompted, select the location where you want to Fork to.
 
-####Step 2 <br>
+#### Step 2 <br>
 ```Clone``` your fork. This copies the contents of your fork to a location on your machine. <br>
 
 ![GitBash](images/ProGuideContributeSamples/git-bash.png)
@@ -38,7 +38,7 @@ $ git clone <Git SSH URL for the contributing-to-pro repo your forked>
 ![GenericInformation32.png](images/ProGuideContributeSamples/GenericInformation32.png) Copy the URL to your clipboard using the copy button located in the bottom right of [this repo](../).<br><br>
 ![GitsshUrl.PNG](images/ProGuideContributeSamples/GitsshUrl.PNG)<br>
 
-####Step 3 <br>
+#### Step 3 <br>
 Create a ```Branch```. <br>
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -50,7 +50,7 @@ $git branch <username>/<add-in-name>
 
 Recommended naming convention for the branch is &lt;username&gt;/&lt;add-in-name&gt;. Avoid using spaces or other special characters. / is allowed to differentiate between parts of the branch name.<br>
 
-####Step 4 <br>
+#### Step 4 <br>
 ```Checkout``` your branch.
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -65,7 +65,7 @@ $git checkout <username>/<add-in-name>
 $git checkout -b <username>/<add-in-name>
 ```
 
-####Step 5 <br>
+#### Step 5 <br>
 **a.** Open Visual Studio. Create a new ArcGIS Pro Module Add-in Project using the ArcGIS Pro SDK for .NET Project Templates.  See [Developing with ArcGIS Pro: Getting Started](https://github.com/esri/arcgis-pro-sdk/wiki#getting-started) for help.  The project should reside in the appropriate  [ArcGIS Pro Topic folder](ProConcepts-ArcGIS-Pro-Add-in-Samples#arcgis-pro-samples-topics) in the  cloned folder created in step 2.
 
 If you already have an ArcGIS Pro Add-In, then open this project in Visual Studio.
@@ -76,7 +76,7 @@ If you already have an ArcGIS Pro Add-In, then open this project in Visual Studi
 
 ![GenericInformation32.png](images/ProGuideContributeSamples/GenericInformation32.png)Right click the project node and select ```Properties``` from the context menu choices. In the project Properties dialog, select the ```Build``` tab and turn on ```XML Documentation File``` checkbox. <br>
 
-####Step 6<br>
+#### Step 6<br>
 Add triple slash comments for the Module class in your sample. At a minimum, the ```Summary``` tag should explain the purpose of the sample. Additionally, the ```Remarks``` tag can be filled with some extra information that you want to share about the sample. The triple slash comments for the Module class is used by an automated tool to create a markdown face page after your sample submission has been accepted.
 
 ```csharp
@@ -115,12 +115,12 @@ internal class TimeModule : Module
 {..
 ```
 
-####Step 7<br>
+#### Step 7<br>
 Provide a triple slash header for all the classes in your sample. This will help others understand your sample better.
 
 Ideally, you should triple slash comment everything. Remember, others will be reading your comments to understand the purpose of your code.
 
-####Step 8<br>
+#### Step 8<br>
 Open the Config.daml file. Complete the metadata section at the top of this file.  
 
 ```xml
@@ -136,7 +136,7 @@ Open the Config.daml file. Complete the metadata section at the top of this file
 </AddInInfo>
 ```
 
-####Step 9<br>
+#### Step 9<br>
 Add this exact Copyright header to the top of every source file:
 
 ###### C&#35;
@@ -171,10 +171,10 @@ Add this exact Copyright header to the top of every source file:
 '   limitations under the License. 
 ```
 
-####Step 10 <br>
+#### Step 10 <br>
 Compile and run your sample to test it with ArcGIS Pro.
 
-####Step 11 <br>
+#### Step 11 <br>
 ``Stage`` and ``Commit`` your changes to your local branch.
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -184,7 +184,7 @@ $git add --all
 $git commit -m "Comment describing change"
 ```
 
-####Step 12 <br>
+#### Step 12 <br>
 ``Push`` your branch to your remote repository on GitHub.
 
 ![Git Bash](images/ProGuideContributeSamples/git-bash.png)
@@ -193,7 +193,7 @@ $git commit -m "Comment describing change"
 git push origin <username>/<add-in-name>
 ```
 
-####Step 13 <br>
+#### Step 13 <br>
 
 Submit a pull request. The ArcGIS Pro SDK team will process the pull request.
 

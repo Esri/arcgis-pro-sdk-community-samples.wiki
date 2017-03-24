@@ -7,7 +7,7 @@ Date:          01/12/2017
 ArcGIS Pro:    1.4
 Visual Studio: 2013, 2015
 ```
-###In this topic
+### In this topic
 
 [What is an ArcGIS Pro Sample?](#what-is-an-arcgis-pro-sample)<br>
 [Purpose of the ArcGIS Pro Samples](#purpose-of-the-arcgis-pro-samples)<br>
@@ -18,7 +18,7 @@ Visual Studio: 2013, 2015
 
 ***
 
-##What is an ArcGIS Pro Sample?
+## What is an ArcGIS Pro Sample?
 
 An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demonstrates a specific functionality of ArcGIS Pro using its .NET API. ArcGIS Pro Add-In Samples are available in this repository [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples).
 
@@ -26,11 +26,11 @@ An ArcGIS Pro Add-In Sample is a standalone C# or Visual Basic project that demo
 
 [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples): New sample contributions from the user community are welcomed into this repository. Click [here](../../arcgis-pro-sdk-community-samples/wiki/How-to-contribute-samples) to learn how to contribute code samples.
 
-##Purpose of the ArcGIS Pro Samples
+## Purpose of the ArcGIS Pro Samples
 
 The goal of ArcGIS Pro Samples is to provide developers some guidance on how to use the new ArcGIS Pro .NET API to extend ArcGIS Pro. We hope to illustrate common tasks, useful workflows, UI design tips that integrates the add-in well within the application and other powerful capabilities of ArcGIS Pro. These samples also demonstrate the coding guidlines to use while you develop with ArcGIS Pro.
 
-##ArcGIS Pro Samples Topics
+## ArcGIS Pro Samples Topics
 
 ArcGIS Pro Samples in the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repository are categorized into a set of pre-defined topics.  The sample will be placed in a physical folder that corresponds to the topic name. The add-in's config.daml file will also contain metadata that lists the topic. For example, if the Add-in illustrates Map Authoring and Geoprocessing then the &lt;Subject&gt;&lt;/Subject&gt; tag in the Config.daml would look like this:
 
@@ -45,53 +45,53 @@ ArcGIS Pro Samples in the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sd
 
 Note: the default topic, if none are selected, is **Framework**
 
-#####Content
+##### Content
 Functionality that alters, edits, and/or manipulates the project content of ArcGIS Pro. This includes sharing and search APIs, portal, database, and server connections. Content functionality is primarily found in the ArcGIS.Desktop.Core.dll and ArcGIS.Desktop.Catalog.dll.
 
-#####Framework
+##### Framework
 Functionality that customizes, extends, or uses the ArcGIS Pro framework to include executing core commands, events, notifications, menus, conditions, tasks, DAML configuration, custom property sheets, backstage tabs, or custom project and application settings. Framework functionality is found in ArcGIS.Desktop.Framework.dll.
 
-#####Editing
+##### Editing
 Functionality that edits features or uses edit settings such as snapping. Editing functionality is found in ArcGIS.Desktop.Editing.dll.
 
-#####Geodatabase
+##### Geodatabase
 Functionality that uses the fine-grained Geodatabase API. Geodatabase API functionality is found in ArcGIS.Core.dll. Geodatabase would commonly be used in conjunction with Map Exploration, Map Authoring, and Editing.
 
-#####Geometry
+##### Geometry
 Functionality that uses the fine-grained Geometry API. Geometry API functionality is found in ArcGIS.Core.dll. Geometry would commonly be used in conjunction with Map Exploration and Editing.
 
-#####Geoprocessing
+##### Geoprocessing
 Functionality that uses the Geoprocessing API (to execute and manipulate GP tools). Geoprocessing API functionality is primarily found in ArcGIS.Desktop.Core.dll.
 
-#####Layouts
+##### Layouts
 Functionality that manipulates, configures, edits, or uses Layouts. Layouts API functionality is found in ArcGIS.Desktop.Mapping.dll and ArcGIS.Desktop.Layouts.dll.
 
-#####Map Authoring
+##### Map Authoring
 Functionality that creates, manipulates, edits, or uses Maps and Layers. This includes properties, symbology, renderers, and table of contents, Map Authoring API functionality is primarily found in ArcGIS.Desktop.Mapping.dll.
 
-#####Map Exploration
+##### Map Exploration
 Functionality that manipulates and interacts with the mapview. This includes bookmarks, camera, time, feature selection tools, identify, SLAP, and measure. Map Exploration API functionality is primarily found in ArcGIS.Desktop.Mapping.dll.
 
-#####CoreHost 
+##### CoreHost 
 This topic provides a brief introduction to building stand-alone apps with the ArcGIS Pro ArcGIS.CoreHost and ArcGIS.Core assemblies.  CoreHost API functionality is primarily found in ArcGIS.CoreHost.dll and ArcGIS.Core.dll.
 
-#####DataReviewer  
+##### DataReviewer  
 The ArcGIS.Desktop.DataReviewer namespace provides access to the classes and members that offer the ability to manage Reviewer results, sessions, and batch job items. DataReviewer API functionality is primarily found in ArcGIS.Desktop.DataReviewer.dll.
 
-#####Tasks  
+##### Tasks  
 The ArcGIS.Desktop.TaskAssistant namespace provides access to the classes and members that offer the ability to access, open, close or export task items.  Tasks API functionality is primarily found in ArcGIS.Desktop.TaskAssistant.dll. 
 
-#####Sharing  
+##### Sharing  
 The ArcGIS.Desktop.Core namespace provides access to the classes and member that offer access to Portal and ArcGIS Online resources.  Sharing API functionality is primarily found in ArcGIS.Desktop.Sharing.dll.
 
-#####Workflow Manager  
+##### Workflow Manager  
 The ArcGIS.Desktop.Workflow namespace provides access to classes and members that allow you to, establish and manage a Workflow Manager database connection, create jobs and configure their properties, execute job workflows and queries, and retrieve configuration information from the Workflow Manager database.  Workflow Manager API functionality is primarily found in ArcGIS.Desktop.Workflow.dll.  
 
-##Contribute Samples
+## Contribute Samples
 
 We welcome sample contributions from everyone to the [arcgis-pro-sdk-community-samples repo](../../arcgis-pro-sdk-community-samples).  Samples have to follow certain guidelines in order to be accepted into this repo. This [wiki](../../arcgis-pro-sdk-community-samples/wiki/ProGuide-Contribute-Samples) provides step by step instructions on how to create an ArcGIS Pro Sample that is ready for the  [arcgis-pro-sdk-community-samples repo](../../arcgis-pro-sdk-community-samples).
 
-##Elements of an ArcGIS Pro Sample
+## Elements of an ArcGIS Pro Sample
 
 When you have an ArcGIS Sample ready for contribution, use the checklist below to confirm that you have met all the requirements for it to be accepted into the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-community-samples) repository. Once the sample has been accepted a [Sample Face Page](#samples-face-page) is automatically generated and added to your solution.
 
@@ -196,7 +196,7 @@ The information you provide here will be used in the sample face page to create 
 '   limitations under the License. 
 ```
 
-##Samples face page
+## Samples face page
 
 Each sample has a face page in markdown format (.md) which contains metadata and description information for the sample. Key elements of a face page are:
 
