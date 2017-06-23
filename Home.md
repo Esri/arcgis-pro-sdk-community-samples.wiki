@@ -1,8 +1,8 @@
-## arcgis-pro-sdk-community-samples - ArcGIS Pro 1.4 SDK for .NET Wiki
+## ArcGIS Pro 2.0 SDK for .NET Community Samples Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.4 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.0 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
@@ -21,34 +21,37 @@ This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 1.4 SDK fo
 * [arcgis-pro-sdk-community-samples](http://github.com/Esri/arcgis-pro-sdk-community-samples)
 * [ArcGISPro Registry Keys](http://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS-Pro-Registry-Keys)
 * [FAQ](http://github.com/Esri/arcgis-pro-sdk/wiki/FAQ)
-* [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/1.4.0.7198)
+* [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/2.0.0.7198)
 * [ProConcepts: ArcGIS Pro Add in Samples](https://github.com/Esri/arcgis-pro-sdk-community-samples/wiki/ProConcepts-ArcGIS-Pro-Add-in-Samples)
 
 ![ArcGIS Pro SDK for .NET Icons](https://esri.github.io/arcgis-pro-sdk/images/Home/Image-of-icons.png "ArcGIS Pro SDK Icons")
+
+* [ProConcepts: 2.0 Migration](http://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-2.0-Migration-Guide)  
+* [ProSnippets: 2.0 Migration](http://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Migrating-to-2.0)  
+* [ProSnippets: 2.0 Migration Samples](http://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-2.0-Migration-Samples)  
 
 ### Requirements
 The requirements for the machine on which you develop your ArcGIS Pro add-ins are listed here.
 
 #### ArcGIS Pro
 
-* ArcGIS Pro 1.4  
+* ArcGIS Pro 2.0  
 
 #### Supported platforms
 
-* Windows 10 (Home, Pro, Enterprise, Education) (64 bit [EM64T])  
-* Windows 8.1 Basic, Professional, and Enterprise (64 bit [EM64T]) 
-* Windows 8 Basic, Professional, and Enterprise (64 bit [EM64T]) 
-* Windows 7 SP1 Ultimate, Enterprise, Professional, and Home Premium (64 bit [EM64T]) 
+* Windows 10 (Home, Pro, Enterprise) (64 bit [EM64T])
+* Windows 8.1 Professional, and Enterprise (64 bit [EM64T]) 
+* Windows 7 SP1 Ultimate, Enterprise and Professional (64 bit [EM64T]) 
 
 #### Supported .NET framework
 
 * Microsoft .NET Framework 4.6.1 Developer Pack  
 
-#### Supported IDEs
+#### Supported IDEs  
 
+* Visual Studio 2017 (Professional, Enterprise, and Community Editions)
 * Visual Studio 2015 (Professional, Enterprise, and Community Editions)
-* Visual Studio 2013 (Professional, Premium, Ultimate, and Community Editions) 
-
+ 
 Note: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
 
 ### Installing ArcGIS Pro SDK for .NET

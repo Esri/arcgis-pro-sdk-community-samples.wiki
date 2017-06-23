@@ -4,8 +4,8 @@ Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
 Date:          01/12/2017
-ArcGIS Pro:    1.4
-Visual Studio: 2013, 2015
+ArcGIS Pro:    2.0
+Visual Studio: 2015, 2017
 ```
 ### In this topic
 
@@ -78,6 +78,9 @@ This topic provides a brief introduction to building stand-alone apps with the A
 ##### DataReviewer  
 The ArcGIS.Desktop.DataReviewer namespace provides access to the classes and members that offer the ability to manage Reviewer results, sessions, and batch job items. DataReviewer API functionality is primarily found in ArcGIS.Desktop.DataReviewer.dll.
 
+##### Raster
+Functionality that manipulates, configures, edits, or uses Raster data. Raster API functionality is found in ArcGIS.Desktop.Core.dll.  
+
 ##### Tasks  
 The ArcGIS.Desktop.TaskAssistant namespace provides access to the classes and members that offer the ability to access, open, close or export task items.  Tasks API functionality is primarily found in ArcGIS.Desktop.TaskAssistant.dll. 
 
@@ -99,7 +102,7 @@ When you have an ArcGIS Sample ready for contribution, use the checklist below t
 
 Right click the project node and select ```Properties``` from the context menu choices. In the project Properties dialog, select the ```Build``` tab and turn on ```XML Documentation File``` checkbox. <br>
 
-![XML-doc.png](images/ProConcepts ArcGIS Pro Add in Samples/XML-doc.png "Build with XML Documentation Output Option")
+![XML-doc.png](images/ProConceptsArcGISProAddinSamples/XML-doc.png "Build with XML Documentation Output Option")
 
 **2.** Provide triple slash comment for the Module class. **(Required)**<br>
 
@@ -206,4 +209,4 @@ Each sample has a face page in markdown format (.md) which contains metadata and
 4. Navigation links
 5. How to use the Sample section
 
-![Anatomy of a Sample Face Page](images/ProConcepts ArcGIS Pro Add in Samples/anatomy-face-page.png "Anatomy of a Sample Face Page")
+![Anatomy of a Sample Face Page](images/ProConceptsArcGISProAddinSamples/anatomy-face-page.png "Anatomy of a Sample Face Page")
