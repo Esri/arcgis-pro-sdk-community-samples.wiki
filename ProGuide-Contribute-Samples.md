@@ -142,11 +142,11 @@ Add this exact Copyright header to the top of every source file:
 ###### C&#35;
 ```csharp
 //   Copyright 2017 Esri
-//   Licensed under the Apache License, Version 2.1 (the "License");
+//   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
 
-//       http://www.apache.org/licenses/LICENSE-2.1
+//       http://www.apache.org/licenses/LICENSE-2.0
 
 //   Unless required by applicable law or agreed to in writing, software
 //   distributed under the License is distributed on an "AS IS" BASIS,
@@ -158,11 +158,11 @@ Add this exact Copyright header to the top of every source file:
 ###### Visual Basic
 ```vb
 '   Copyright 2017 Esri
-'   Licensed under the Apache License, Version 2.1 (the "License");
+'   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
 
-'       http://www.apache.org/licenses/LICENSE-2.1
+'       http://www.apache.org/licenses/LICENSE-2.0
 
 '   Unless required by applicable law or agreed to in writing, software
 '   distributed under the License is distributed on an "AS IS" BASIS,
