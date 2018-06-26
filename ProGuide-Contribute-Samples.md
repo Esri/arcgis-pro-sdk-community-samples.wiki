@@ -7,8 +7,8 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          01/12/2017
-ArcGIS Pro:    2.1
+Date:          06/12/2018
+ArcGIS Pro:    2.2
 Visual Studio: 2015, 2017
 ```
 ### Submission Process
@@ -125,7 +125,7 @@ Open the Config.daml file. Complete the metadata section at the top of this file
 
 ```xml
 <AddInInfo id="{57f1bfc8-4ec8-4178-9000-2a7d2b956cea}" version="1.0" 
-		desktopVersion="2.1.3000">
+		desktopVersion="2.2.3000">
 	<Name>Time Navigation</Name>
 	<Subject>Map Exploration</Subject>
 	<Description>Adds additional controls to navigate through time.</Description>
@@ -141,7 +141,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### C&#35;
 ```csharp
-//   Copyright 2017 Esri
+//   Copyright 2018 Esri
 //   Licensed under the Apache License, Version 2.0 (the "License");
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
@@ -157,7 +157,7 @@ Add this exact Copyright header to the top of every source file:
 
 ###### Visual Basic
 ```vb
-'   Copyright 2017 Esri
+'   Copyright 2018 Esri
 '   Licensed under the Apache License, Version 2.0 (the "License");
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
