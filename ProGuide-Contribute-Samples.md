@@ -7,9 +7,9 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
-Date:          01/10/2019
-ArcGIS Pro:    2.3
-Visual Studio: 2015, 2017
+Date:          06/27/2019
+ArcGIS Pro:    2.4
+Visual Studio: 2017, 2019
 ```
 ### Submission Process
 
@@ -125,7 +125,7 @@ Open the Config.daml file. Complete the metadata section at the top of this file
 
 ```xml
 <AddInInfo id="{57f1bfc8-4ec8-4178-9000-2a7d2b956cea}" version="1.0" 
-		desktopVersion="2.3.3000">
+		desktopVersion="2.4.3000">
 	<Name>Time Navigation</Name>
 	<Subject>Map Exploration</Subject>
 	<Description>Adds additional controls to navigate through time.</Description>

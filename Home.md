@@ -1,8 +1,8 @@
-## ArcGIS Pro 2.3 SDK for .NET Community Samples Wiki
+## ArcGIS Pro 2.4 SDK for .NET Community Samples Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.3 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.4 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
@@ -21,7 +21,7 @@ This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.3 SDK fo
 * [arcgis-pro-sdk-community-samples](https://github.com/Esri/arcgis-pro-sdk-community-samples)
 * [ArcGIS Pro DAML ID Reference](https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS-Pro-DAML-ID-Reference)
 * [FAQ](https://github.com/Esri/arcgis-pro-sdk/wiki/FAQ)
-* [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/2.3.0.15769)
+* [ArcGIS Pro SDK icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/2.4.0.19946)
 
 
 ![ArcGIS Pro SDK for .NET Icons](https://Esri.github.io/arcgis-pro-sdk/images/Home/Image-of-icons.png  "ArcGIS Pro SDK Icons")
@@ -31,7 +31,7 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 
 #### ArcGIS Pro
 
-* ArcGIS Pro 2.3
+* ArcGIS Pro 2.4
 
 #### Supported platforms
 
@@ -45,19 +45,21 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 
 #### Supported IDEs
 
+* Visual Studio 2019 (Professional, Enterprise, and Community Editions)
 * Visual Studio 2017 (Professional, Enterprise, and Community Editions)
-* Visual Studio 2015 (Professional, Enterprise, and Community Editions) (**Deprecated at 2.3**)
 
-#### Deprecation Notice
- Visual Studio 2015 has been deprecated at 2.3. Support will be removed with the next release.
-
-Note: [ArcGIS Pro system requirements](https://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
+**Deprecation notice:** Visual Studio 2015 has been deprecated at 2.3. ArcGIS Pro SDK 2.4 works with Visual Studio 2017 and 2019.
+ 
+Note: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
 
 ## Installing ArcGIS Pro SDK for .NET
 
-ArcGIS Pro SDK for .NET can be downloaded and installed from within Visual Studio.
+ArcGIS Pro SDK for .NET can be downloaded and installed using either one of the following options:
 
-Read the [ProGuide: Installation and Upgrade](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) for detailed installation instructions.
+* Download and install from within Visual Studio
+* Download from MyEsri.com
+
+Read the [ProGuide: Installation and Upgrade](http://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) for detailed installation instructions.
 
 ### Issues
 

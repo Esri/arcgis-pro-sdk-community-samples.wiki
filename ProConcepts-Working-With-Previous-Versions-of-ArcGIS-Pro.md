@@ -4,8 +4,8 @@ Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, http://www.esri.com
 Date:          01/10/2019
-ArcGIS Pro:    2.3
-Visual Studio: 2015, 2017
+ArcGIS Pro:    2.4
+Visual Studio: 2017, 2019
 ```
 ### In this topic
 
@@ -21,7 +21,7 @@ The samples in the [arcgis-pro-sdk-community-samples](../../arcgis-pro-sdk-commu
 
 ![Sample Shipping Label](images/ProConceptsWorkingWithPreviousVersionsofArcGISPro/shippinglabel.png "Shows versions on Shipping Label Sample")
 
-The sample shipping label above indicates that MapToolWithCustomPopup requires Visual Studio 2015, C# 6.0, .NET Target Framework 4.6.1, and at least ArcGIS Pro 2.3 to build the sample using Visual Studio. The built sample can then be used with ArcGIS Pro 2.3 or later as long as the ArcGIS Pro version is a 1.x release (i.e., 2.1, 1.5) and not a 2.x or later release. The community samples repository is usually updated to work with the latest versions of ArcGIS Pro and ArcGIS Pro SDK; however, developers who want to develop add-ins for earlier releases of ArcGIS Pro can follow the steps described below.
+The sample shipping label above indicates that MapToolWithCustomPopup requires Visual Studio 2015, C# 6.0, .NET Target Framework 4.6.1, and at least ArcGIS Pro 2.4 to build the sample using Visual Studio. The built sample can then be used with ArcGIS Pro 2.4 or later as long as the ArcGIS Pro version is a 1.x release (i.e., 2.1, 1.5) and not a 2.x or later release. The community samples repository is usually updated to work with the latest versions of ArcGIS Pro and ArcGIS Pro SDK; however, developers who want to develop add-ins for earlier releases of ArcGIS Pro can follow the steps described below.
 
 **Note:** When developing add-ins for an earlier version of ArcGIS Pro (i.e., 1.2), your development environment requires that the same earlier version of ArcGIS Pro (i.e., 1.2) is installed on your development machine.  The development system must also satisfy the ArcGIS Pro SDK requirements for the installed version of ArcGIS Pro as outlined [here](https://github.com/Esri/arcgis-pro-sdk-community-samples#requirements).  
 
@@ -51,14 +51,14 @@ The following screen shot shows a specific sample's readme file with the shippin
 
 ### Back porting a new sample for an earlier version of ArcGIS Pro
 
-You can back port any given sample to your release of ArcGIS Pro as long as the major version number is the same (for example, **1.**, as in 1.2, 2.1, 2.3).  When back porting sample source code, you have to change the .NET Target Framework version first (check the requirements for the supported .NET Framework for your ArcGIS Pro release). Next, in a case where your compiler doesn't understand C# 6.0 syntax, you need to replace any 6.0 syntax with the C# 5.0 compatible version.  Finally, you have to set the desktopVersion attribute in the config.daml file to your version. 
+You can back port any given sample to your release of ArcGIS Pro as long as the major version number is the same (for example, **1.**, as in 1.2, 2.1, 2.4).  When back porting sample source code, you have to change the .NET Target Framework version first (check the requirements for the supported .NET Framework for your ArcGIS Pro release). Next, in a case where your compiler doesn't understand C# 6.0 syntax, you need to replace any 6.0 syntax with the C# 5.0 compatible version.  Finally, you have to set the desktopVersion attribute in the config.daml file to your version. 
 
 
 ```xml
 <ArcGIS defaultAssembly="RenderingAddin.dll" defaultNamespace="RenderingAddin" ...>
   
   <AddInInfo id="{1b1edeb7-c574-4719-b067-db260f3246cd}" version="1.0" 
-        desktopVersion="2.3.5747">
+        desktopVersion="2.4.5747">
     <Name>RenderingAddin</Name>
      ...
   </AddInInfo>
