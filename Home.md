@@ -1,8 +1,8 @@
-## ArcGIS Pro 2.5 SDK for .NET Community Samples Wiki
+## ArcGIS Pro 2.6 SDK for .NET Community Samples Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.5 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.6 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
@@ -31,7 +31,7 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 
 #### ArcGIS Pro
 
-* ArcGIS Pro 2.5
+* ArcGIS Pro 2.6
 
 #### Supported platforms
 
@@ -47,7 +47,12 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 * Visual Studio 2019 (Professional, Enterprise, and Community Editions)
 * Visual Studio 2017 (Professional, Enterprise, and Community Editions)
 
-Note: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
+#### Third party assemblies
+
+[ArcGIS Pro 2.6 SDK for .NET Third party assemblies](https://github.com/Esri/arcgis-pro-sdk#requirements) 
+
+
+Note: [ArcGIS Pro system requirements](https://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
 
 ## Installing ArcGIS Pro SDK for .NET
 
