@@ -1,6 +1,12 @@
 ﻿################################################################################
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
+#Data
+*.gdb
+*.zip
+*.7z
+*.sqlite
+*.bak
 
-/.vs/arcgis-pro-sdk-community-samples.wiki/v15
 /.vs
+/.gitignore

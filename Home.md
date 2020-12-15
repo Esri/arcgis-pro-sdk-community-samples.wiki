@@ -2,6 +2,7 @@
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
+
 This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 2.6 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ********  
