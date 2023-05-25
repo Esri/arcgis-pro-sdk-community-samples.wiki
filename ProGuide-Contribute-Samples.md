@@ -6,10 +6,10 @@ To contribute samples, it is recommended to have some background on Git and GitH
 Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
-Organization:  Esri, http://www.esri.com
-Date:          12/01/2020
-ArcGIS Pro:    2.7
-Visual Studio: 2017, 2019
+Organization:  Esri, https://www.esri.com
+Date:          01/31/2023
+ArcGIS Pro:    3.1
+Visual Studio: 2022
 ```
 ### Submission Process
 
@@ -18,7 +18,7 @@ If you wish to contribute to this website, please fork it on GitHub, push your s
 ##### Resources
 * Download the ArcGIS Pro SDK from [here](https://github.com/esri/arcgis-pro-sdk/wiki#installing-arcgis-pro-sdk-for-net)
 * If you do not have one already, create an account on https://github.com/
-* Download and install Git SCM from http://git-scm.com/. (Note: Command line examples explained below use the Git Bash shell included with Git SCM.)
+* Download and install Git SCM from https://git-scm.com/. (Note: Command line examples explained below use the Git Bash shell included with Git SCM.)
 
 #### Step 1 <br>
 ```Fork``` [this repository](../) to make a copy of it in your account on GitHub. <br>
@@ -146,7 +146,7 @@ Add this exact Copyright header to the top of every source file:
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
 
-//       http://www.apache.org/licenses/LICENSE-2.0
+//       https://www.apache.org/licenses/LICENSE-2.0
 
 //   Unless required by applicable law or agreed to in writing, software
 //   distributed under the License is distributed on an "AS IS" BASIS,
@@ -162,7 +162,7 @@ Add this exact Copyright header to the top of every source file:
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
 
-'       http://www.apache.org/licenses/LICENSE-2.0
+'       https://www.apache.org/licenses/LICENSE-2.0
 
 '   Unless required by applicable law or agreed to in writing, software
 '   distributed under the License is distributed on an "AS IS" BASIS,

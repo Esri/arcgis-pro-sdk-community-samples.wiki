@@ -2,10 +2,10 @@
 Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
-Organization:  Esri, http://www.esri.com
-Date:          12/01/2020
-ArcGIS Pro:    2.7
-Visual Studio: 2017, 2019
+Organization:  Esri, https://www.esri.com
+Date:          01/31/2023
+ArcGIS Pro:    3.1
+Visual Studio: 2022
 ```
 ### In this topic
 
@@ -174,7 +174,7 @@ The information you provide here will be used in the sample face page to create 
 //   you may not use this file except in compliance with the License.
 //   You may obtain a copy of the License at
 
-//       http://www.apache.org/licenses/LICENSE-2.0
+//       https://www.apache.org/licenses/LICENSE-2.0
 
 //   Unless required by applicable law or agreed to in writing, software
 //   distributed under the License is distributed on an "AS IS" BASIS,
@@ -190,7 +190,7 @@ The information you provide here will be used in the sample face page to create 
 '   you may not use this file except in compliance with the License.
 '   You may obtain a copy of the License at
 
-'       http://www.apache.org/licenses/LICENSE-2.0
+'       https://www.apache.org/licenses/LICENSE-2.0
 
 '   Unless required by applicable law or agreed to in writing, software
 '   distributed under the License is distributed on an "AS IS" BASIS,
