@@ -7,9 +7,9 @@ Language:      C# and Visual Basic
 Subject:       Framework
 Contributor:   ArcGIS Pro SDK Team <arcgisprosdk@esri.com>
 Organization:  Esri, https://www.esri.com
-Date:          11/01/2025
-ArcGIS Pro:    3.6
-Visual Studio: 2022
+Date:          02/12/2026
+ArcGIS Pro:    3.7
+Visual Studio: 2026
 ```
 ### Submission Process
 
