@@ -1,8 +1,8 @@
-## ArcGIS Pro 3.7 SDK for .NET Community Samples Wiki
+## ArcGIS Pro 3.8 SDK for .NET Community Samples Wiki
 
 Welcome to the arcgis-pro-sdk-community-samples wiki!
 
-This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 3.7 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
+This repository contains ArcGIS Pro Add-In Samples for the ArcGIS Pro 3.8 SDK for .NET.  The samples are demonstrating the key functionalities in the following functional areas of ArcGIS Pro: Content, Framework, Editing, Geodatabase, Geometry, Geoprocessing, Layouts, Map Authoring, Map Exploration, CoreHost, DataReviewer, Tasks, Sharing, and Workflow Manager.
 
 ******** 
 **In this topic**  
@@ -34,7 +34,7 @@ You can use the above Pro SDK Icons as the image for your controls on the Pro Ri
 ```xml
 <button...largeImage="pack://application:,,,/ArcGIS.Desktop.Resources;component/Images/<ImageNameHere>"/>
 ```
-The icons below are new at ArcGIS Pro 3.7. To use these icons, download the Icons.zip from this link: [ArcGIS Pro SDK Icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/3.0.0.29751)    
+The icons below are new at ArcGIS Pro 3.8. To use these icons, download the Icons.zip from this link: [ArcGIS Pro SDK Icons](https://github.com/Esri/arcgis-pro-sdk/releases/tag/3.0.0.29751)    
 <p align = center><a href="https://Esri.github.io/arcgis-pro-sdk/images/Home/Image-of-icons-third.png" target="_blank">
   <img align="center" src="https://Esri.github.io/arcgis-pro-sdk/images/Home/Image-of-icons-third.png"/>
 </a></p>
@@ -44,7 +44,7 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 
 #### ArcGIS Pro
 
-* ArcGIS Pro 3.7
+* ArcGIS Pro 3.8
 
 #### Supported platforms
 
@@ -55,9 +55,11 @@ The requirements for the machine on which you develop your ArcGIS Pro add-ins ar
 #### Supported .NET
 
 * Microsoft .NET Runtime 10.0.3 or [better](https://github.com/dotnet/core/blob/main/release-notes/10.0/README.md). [Download .NET 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
-* To upgrade an ArcGIS Pro SDK project build with release 3.0-3.2 to release 3.3-3.7 (.NET 8.0), and release 3.7 (.NET 10.0), see the [ProGuide .NET 10 Upgrade](https://github.com/esri/arcgis-pro-sdk/wiki/ProGuide-NET-10-Upgrade)  
+* To upgrade an ArcGIS Pro SDK project build with release 3.0-3.2 to release 3.3-3.8 (.NET 8.0), and release 3.8 (.NET 10.0), see the [ProGuide .NET 10 Upgrade](https://github.com/esri/arcgis-pro-sdk/wiki/ProGuide-NET-10-Upgrade)  
 
 #### Supported IDEs
+
+* Visual Studio Code (v1.137.0 or higher)  
 
 * Visual Studio 2026 (v18.4.1 or higher)  
    * Community Edition  
@@ -68,16 +70,16 @@ We recommend installing a minimum version of 18.4.1 of Visual Studio. This versi
 
 #### Third party assemblies
 _**Newtonsoft Json**_  
-* At 3.7, ArcGIS Pro is using version 13.0.3.27908 of the Newtonsoft Json NuGet. If you require Newtonsoft NuGet in your add-ins it is recommended to use the same version.  
+* At 3.8, ArcGIS Pro is using version 13.0.4.30916 of the Newtonsoft Json NuGet. If you require Newtonsoft NuGet in your add-ins it is recommended to use the same version.  
 
 _**WebView2**_  
-* Add-in developers can use the new WebViewBrowser control based on Microsoft Edge WebView2. Microsoft Edge WebView2 Runtime version 132 or later is required.  
+* Add-in developers can use the new WebViewBrowser control based on Microsoft Edge WebView2. Microsoft Edge WebView2 Runtime version 1.0.2277 or later is required.  
 
 [ArcGIS Pro system requirements](https://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
 
 ## Installing ArcGIS Pro SDK for .NET
 
-ArcGIS Pro SDK for .NET can be downloaded and installed from within Visual Studio. To install ArcGIS Pro 3.7 SDK, you must use the Extensions > Manage Extensions > Online and search for it from the Visual Studio marketplace. Use the search string "ArcGIS Pro SDK". There will be 3 separate extensions you can install: 
+ArcGIS Pro SDK for .NET can be downloaded and installed from within Visual Studio. To install ArcGIS Pro 3.8 SDK, you must use the Extensions > Manage Extensions > Online and search for it from the Visual Studio marketplace. Use the search string "ArcGIS Pro SDK". There will be 3 separate extensions you can install: 
 * ArcGIS Pro SDK for .NET, 
 * ArcGIS Pro SDK for .NET (Utilities) 
 * ArcGIS Pro SDK for .NET (Migration).
